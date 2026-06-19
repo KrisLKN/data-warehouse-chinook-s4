@@ -1,0 +1,6 @@
+~$*
+*.tmp
+AUTRES/
+context_log.md
+Thumbs.db
+.DS_Store
